@@ -1,4 +1,7 @@
 #Program to remove the duplicate items from a list
-list = ["hello","my","self","rushikesh","my","name","is","rushikesh"]
-for i in range(10,1,-1):
-    print(i)
+numbers = [10,20,10,30,20,40,10]
+unique = []
+for n in numbers:
+    if n not in unique:
+        unique.append(n)
+print(unique)
