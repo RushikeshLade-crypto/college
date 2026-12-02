@@ -11,7 +11,8 @@
 10. reverse() - Reverses the order of the list
 11. sort() - Sorts the list
 
-*Append*\n
+*Append*
+
 fruits = ["apple", "banana", "cherry"]
 fruits.append("orange")
 
