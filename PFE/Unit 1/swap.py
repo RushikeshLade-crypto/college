@@ -1,10 +1,7 @@
 n1 = int(input("Enter first number: "))
 n2 = int(input("Enter second number: "))
 
-n1 = n1 + n2
-n2 = n1 - n2
-n1 = n1 - n2
-
-print("After swapping:")
-print("First number is", n1)
-print("Second number is", n2)
+if n1 > n2:
+    print("Maximum number is", n1)
+else:
+    print("Maximum number is", n2)

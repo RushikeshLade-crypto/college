@@ -1,9 +1,10 @@
-H = int(input("Enter hours: "))
-M = int(input("Enter minutes: "))
-S = int(input("Enter seconds: "))
-Hs = H*60*60
-Ms = M*60
-totals = S+Hs+Ms
-radian = totals/43200
-degree = radian*360
-print(f"angle is {degree} degree ")
+n = int(input("Enter N: "))
+
+cards = list(map(int, input("Enter remaining card numbers: ").split()))
+
+expected_sum = n * (n + 1) // 2
+actual_sum = sum(cards)
+
+missing_card = expected_sum - actual_sum
+
+print(f"Missing card = {missing_card}")
