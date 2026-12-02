@@ -1,4 +1,4 @@
-*List Method*
+**List Method**
 1. append() - Adds an element at the end of the list
 2. clear() - Removes all the elements from the list
 3. copy() - Returns a copy of the list
@@ -10,3 +10,11 @@
 9. remove() - Removes the item with the specified value
 10. reverse() - Reverses the order of the list
 11. sort() - Sorts the list
+
+*Append*
+fruits = ["apple", "banana", "cherry"]
+fruits.append("orange")
+
+Output
+['apple', 'banana', 'cherry', 'orange']
+
